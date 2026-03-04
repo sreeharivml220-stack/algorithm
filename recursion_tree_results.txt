@@ -1,0 +1,11 @@
+n	T(n)
+2	3
+4	7
+8	15
+16	31
+32	63
+64	127
+
+Observation: Values grow linearly
+Theoretical Result: T(n) = O(n)
+Verified: Matches recursion tree analysis
